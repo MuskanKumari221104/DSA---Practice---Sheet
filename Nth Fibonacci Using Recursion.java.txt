@@ -1,0 +1,20 @@
+class Solution {
+    public static int countWays(int n) {
+        // code here
+         if (n == 1) {
+                    return 1;
+                }
+                if (n == 2) {
+                    return 2;
+                }
+
+                // Recursive relation: sum of taking 1 step and taking 2 steps
+                return countWays(n - 1) + countWays(n - 2);
+            }
+
+            public static void main(String[] args) {
+                int N = 10;
+                int totalWays = countWays(N);
+                System.out.println("Total distinct ways to reach step " + N + ": " + totalWays);
+            }
+        }
